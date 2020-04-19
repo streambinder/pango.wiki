@@ -17,4 +17,4 @@ adb reboot
 
 ## **How to pull out URI from playlist**
 
-![](./assets/spotitube-faq-uid.jpg)
+![](assets/spotitube-faq-uid.jpg)
