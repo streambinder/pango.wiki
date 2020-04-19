@@ -1,6 +1,6 @@
 # About
 
-![](assets/spotitube-sample.gif)
+![](assets/sample.gif)
 
 Spotitube is a CLI application to programmatically authenticate to your Spotify account, fetch some music collections and synchronize them locally relying on a set of providers, keeping track of playlists files, inserting metadata informations, album artworks, songs lyrics and maximizing audio quality.
 
