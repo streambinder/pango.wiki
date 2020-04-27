@@ -42,7 +42,7 @@ spotitube -folder ~/Music \
     -fix "~/Music/Artist - Song.mp3"
 ```
 
-As have been noticed, few flags tend to be always unchanged, as the `-folder` or the `-playlist` , and it's either boring to always write them if they stick to the same value, or difficult to remember them. To simplify the management of such scenario, a configuration file can be used:
+As have been noticed, few flags tend to be always unchanged, as the `-folder` or the `-playlist`, and it's either boring to always write them if they stick to the same value, or difficult to remember them. To simplify the management of such scenario, a configuration file can be used:
 
 ```yaml
 # the value below is used in case no -folder flag
