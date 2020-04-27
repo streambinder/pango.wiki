@@ -35,7 +35,7 @@ The Spotify application gets linked to this go-lang code using the `SPOTIFY_ID` 
 
 If you want, you can easily create an application to the Spotify [developer area](https://beta.developer.spotify.com/dashboard/applications) and use your own API credentials.
 
-For the ones moving this way, `SPOTIFY_KEY` is associated to `SPOTIFY_ID` : if you create your own app, remember to override both values provided to you by Spotify developers dashboard. In order to do so, keep in mind that during the compilation phase, if `SPOTIFY_KEY` and `SPOTIFY_ID` variables are shell-exported as environment keys, the build instructions will take care of hardcoding them into the binary. If no environment key is found, the resulting binary will need ones everytime its getting executed (still, as environment keys).
+For the ones moving this way, `SPOTIFY_KEY` is associated to `SPOTIFY_ID`: if you create your own app, remember to override both values provided to you by Spotify developers dashboard. In order to do so, keep in mind that during the compilation phase, if `SPOTIFY_KEY` and `SPOTIFY_ID` variables are shell-exported as environment keys, the build instructions will take care of hardcoding them into the binary. If no environment key is found, the resulting binary will need ones everytime its getting executed (still, as environment keys).
 
 By default, the application is coded to use the following redirect URIs:
 
