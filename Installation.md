@@ -21,7 +21,7 @@ Theoretically, Spotitube is taught to be self-updated if not running an updated 
 
 ## Package manager
 
-Installation from repositories is only available for Solus-Project users which have enabled [`ashtray`](/ashtray/) repository:
+Installation from repositories is only available for Solus-Project users which have enabled [`ashtray`](/doc/ashtray) repository:
 
 ```bash
 eopkg it -y spotitube
