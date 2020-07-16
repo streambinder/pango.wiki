@@ -48,16 +48,15 @@ Assure you configure your Spotify application to allow them.
 ### Build instructions
 
 ```bash
-go get github.com/dreadl0ck/zeus
 git clone https://github.com/streambinder/spotitube
 cd spotitube
-zeus build-linux|build-windows
+make build-linux|build-windows
 ```
 
 If you want to install it widely in the system:
 
 ```bash
-zeus install
+make install
 ```
 
 Passing Spotify API credentials:
@@ -66,7 +65,7 @@ Passing Spotify API credentials:
 # the following SPOTIFY_ID and SPOTIFY_KEY are bogus
 SPOTIFY_ID=YJ5U6TSB317572L40EMQQPVEI2HICXFL \
     SPOTIFY_KEY=4SW2W3ICZ3DPY6NWC88UFJDBCZJAQA8J \
-    zeus build-linux|build-windows
+    make build-linux|build-windows
 ```
 
 ### Build using Go tool
@@ -81,7 +80,7 @@ Anyway, take into account that this method won't hardcode Spotify API credential
 
 ### Running on Windows
 
-- For each of the following assets, either install it (making sure their binary path is exported as part of the `%PATH%` variable) or put it in the same folder: `youtube-dl` ([ytdl-org.github.io/youtube-dl](https://ytdl-org.github.io/youtube-dl/download.html)), `ffmpeg` ([ffmpeg.zeranoe.com](https://ffmpeg.zeranoe.com/builds/)), `spotitube` (pick the `exe` variant release).
+- For each of the following assets, either install it (making sure their binary path is exported as part of the `%PATH%` variable) or put all of them in the same folder: `youtube-dl` ([ytdl-org.github.io/youtube-dl](https://ytdl-org.github.io/youtube-dl/download.html)), `ffmpeg` ([ffmpeg.zeranoe.com](https://ffmpeg.zeranoe.com/builds/)), `spotitube` (pick the `exe` variant release).
 - Enter the `cmd`
 - If you didn't follow the `%PATH%` method, enter the folder in which all the downloaded assets are located
 - Run `spotitube` and enjoy
